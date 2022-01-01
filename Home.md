@@ -13,5 +13,5 @@ Resent graduate in the computer networking and cyber security field. Fan on coll
 ***
 
 # Topics
-* [[ What-is-the-Purpose-of-a-Game-Server%3F ]]
+* [[ What is the Purpose of a Game Server? ]]
 
